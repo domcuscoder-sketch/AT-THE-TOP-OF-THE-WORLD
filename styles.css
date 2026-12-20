@@ -10,7 +10,8 @@
 *::before,
 *::after { box-sizing: border-box; }
 
-html, body { margin: 0; padding: 0; overflow-x: hidden; }
+html { margin: 0; padding: 0; overflow-x: hidden; }
+body { margin: 0; padding: 0; }
 
 body {
   min-height: 100vh;
@@ -212,7 +213,8 @@ h1.page-title {
   .timeline-item { grid-template-columns: 1fr; gap: 6px; }
   .timeline-date { font-size: 20px; }
   .timeline { padding: 2px 14px; }
-  .home-panel { padding: 4px 8px 24px; }
+  .home-panel { margin-top: -260px; padding: 4px 8px 24px; }
+  .archive-title { margin-top: 0; }
 }
 
 @media (max-width: 420px) {

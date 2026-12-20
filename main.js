@@ -19,6 +19,7 @@
   }
 
   button.addEventListener('click', () => {
+    window.scrollTo(0, 0);
     const open = menu.classList.toggle('open');
     button.classList.toggle('active', open);
     button.setAttribute('aria-expanded', open ? 'true' : 'false');
