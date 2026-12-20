@@ -127,7 +127,7 @@ h1.page-title {
   flex: 1;
   width: 100vw;
   margin-left: calc(50% - 50vw);
-  background: #ffffff;
+  background: linear-gradient(to bottom, #fdfdfd 0, #ffffff 80px);
   padding: 26px 8px 40px;
   display: flex;
   align-items: flex-start;
@@ -137,7 +137,7 @@ h1.page-title {
 .archive-title {
   width: 100%;
   font-family: 'Anton', Impact, 'Arial Black', sans-serif;
-  font-size: clamp(52px, 16.5vw, 195px);
+  font-size: clamp(48px, 15vw, 175px);
   font-weight: 700;
   line-height: 1.02;
   letter-spacing: 0.01em;
