@@ -10,7 +10,7 @@
 *::before,
 *::after { box-sizing: border-box; }
 
-html, body { margin: 0; padding: 0; }
+html, body { margin: 0; padding: 0; overflow-x: hidden; }
 
 body {
   min-height: 100vh;
@@ -117,14 +117,17 @@ h1.page-title {
   min-height: 100dvh;
 }
 .home-photo {
-  width: 100%;
+  width: 100vw;
+  max-width: none;
+  margin-left: calc(50% - 50vw);
   height: auto;
   border-radius: 0;
 }
 .home-panel {
   flex: 1;
-  width: 100%;
-  background: var(--paper);
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  background: #ffffff;
   padding: 26px 8px 40px;
   display: flex;
   align-items: flex-start;
@@ -165,7 +168,6 @@ h1.page-title {
 /* Expeditions */
 .timeline {
   border: 1px solid var(--line);
-  border-top: 2px solid var(--ink);
   border-radius: var(--radius);
   padding: 2px 18px;
   background: rgba(255, 255, 255, 0.35);
