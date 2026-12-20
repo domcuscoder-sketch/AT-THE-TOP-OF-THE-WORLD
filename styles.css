@@ -68,7 +68,8 @@ h1 { margin: 0; }
   display: none;
   flex-direction: column;
   min-width: 240px;
-  padding: 8px;
+  padding: 10px;
+  gap: 6px;
   background: var(--paper);
   border: 2px solid var(--ink);
   border-radius: var(--radius);
@@ -88,8 +89,8 @@ h1 { margin: 0; }
   border-radius: 12px;
   white-space: nowrap;
 }
-.nav-menu a:hover,
-.nav-menu a.active { background: #ebe5db; }
+.nav-menu a:hover { background: #efe9df; }
+.nav-menu a.active { background: #e2dacd; }
 
 /* Pages - titles sit at the top left */
 .page {
@@ -135,10 +136,11 @@ h1.page-title {
   font-family: 'Anton', Impact, 'Arial Black', sans-serif;
   font-size: clamp(52px, 16.5vw, 195px);
   font-weight: 700;
-  line-height: 0.92;
+  line-height: 1.02;
   letter-spacing: 0.01em;
 }
 .archive-title span { display: block; white-space: nowrap; }
+.archive-title span + span { margin-top: 0.06em; }
 
 /* Photo archive */
 .photo-grid {
