@@ -1,0 +1,28 @@
+// ON TOP OF THE WORLD - menu icon only
+(() => {
+  const button = document.querySelector('.menu-toggle');
+  const menu = document.querySelector('.nav-menu');
+  if (!button || !menu) return;
+
+  function close() {
+    menu.classList.remove('open');
+    button.classList.remove('active');
+    button.setAttribute('aria-expanded', 'false');
+  }
+
+  button.addEventListener('click', () => {
+    const open = menu.classList.toggle('open');
+    button.classList.toggle('active', open);
+    button.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  document.addEventListener('click', (event) => {
+    if (!menu.classList.contains('open')) return;
+    if (menu.contains(event.target) || button.contains(event.target)) return;
+    close();
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') close();
+  });
+})();

@@ -1,0 +1,149 @@
+/* ON TOP OF THE WORLD - blank canvas */
+:root {
+  --paper: #f7f4ee;
+  --ink: #161616;
+  --line: #d6d0c6;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html, body { margin: 0; padding: 0; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; height: auto; filter: none; }
+a { color: inherit; }
+h1 { margin: 0; }
+
+/* Menu icon + expanding options */
+.menu-toggle {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  z-index: 100;
+  width: 46px;
+  height: 46px;
+  border: 0;
+  background: rgba(247, 244, 238, 0.92);
+  cursor: pointer;
+  padding: 0;
+}
+.menu-toggle span {
+  display: block;
+  width: 26px;
+  height: 2px;
+  background: var(--ink);
+  margin: 5px auto;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.menu-toggle.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.menu-toggle.active span:nth-child(2) { opacity: 0; }
+.menu-toggle.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+.nav-menu {
+  position: fixed;
+  top: 72px;
+  right: 18px;
+  z-index: 99;
+  display: none;
+  flex-direction: column;
+  min-width: 230px;
+  padding: 8px 0;
+  background: var(--paper);
+  border: 1px solid var(--ink);
+}
+.nav-menu.open { display: flex; }
+.nav-menu a {
+  font-family: 'Anton', Impact, 'Arial Black', sans-serif;
+  font-size: 21px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 12px 18px;
+  white-space: nowrap;
+}
+.nav-menu a:hover { background: #ebe6dd; }
+
+/* Pages */
+.page {
+  width: min(100% - 40px, 1180px);
+  margin: 0 auto;
+  padding: 96px 0 64px;
+}
+
+h1.page-title {
+  font-family: 'Anton', Impact, 'Arial Black', sans-serif;
+  font-size: clamp(34px, 6vw, 72px);
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  font-weight: 400;
+  margin-bottom: 32px;
+}
+
+/* Home */
+.home-photo { width: 100%; height: auto; }
+
+/* Photo archive */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.photo-grid img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+.photo-grid img.landscape { aspect-ratio: 4 / 3; }
+
+/* News archive */
+.single-photo { width: min(100%, 900px); }
+
+/* Expeditions */
+.timeline { border-top: 1px solid var(--ink); }
+.timeline-item {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 24px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+  align-items: baseline;
+}
+.timeline-date {
+  font-family: 'Anton', Impact, sans-serif;
+  font-size: 24px;
+  line-height: 1;
+  white-space: nowrap;
+}
+.timeline-peak {
+  font-family: 'Anton', Impact, sans-serif;
+  font-size: clamp(24px, 3vw, 38px);
+  line-height: 1;
+  text-transform: uppercase;
+  margin: 0 0 6px;
+}
+.timeline-meta {
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #555;
+}
+
+@media (max-width: 760px) {
+  .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .timeline-item { grid-template-columns: 1fr; gap: 6px; }
+  .timeline-date { font-size: 20px; }
+}
+
+@media (max-width: 420px) {
+  .photo-grid { grid-template-columns: 1fr; }
+}
