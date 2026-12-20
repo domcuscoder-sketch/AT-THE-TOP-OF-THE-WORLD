@@ -141,6 +141,7 @@ h1.page-title {
   font-weight: 700;
   line-height: 1.02;
   letter-spacing: 0.01em;
+  margin-top: -1.05em;
 }
 .archive-title span { display: block; white-space: nowrap; }
 .archive-title span + span { margin-top: 0.06em; }
