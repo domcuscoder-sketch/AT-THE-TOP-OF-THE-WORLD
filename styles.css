@@ -128,7 +128,7 @@ h1.page-title {
   width: 100vw;
   margin-left: calc(50% - 50vw);
   background: linear-gradient(to bottom, #fdfdfd 0, #ffffff 80px);
-  padding: 26px 8px 40px;
+  padding: 12px 8px 40px;
   display: flex;
   align-items: flex-start;
   justify-content: center;
@@ -211,7 +211,7 @@ h1.page-title {
   .timeline-item { grid-template-columns: 1fr; gap: 6px; }
   .timeline-date { font-size: 20px; }
   .timeline { padding: 2px 14px; }
-  .home-panel { padding: 18px 8px 28px; }
+  .home-panel { padding: 4px 8px 24px; }
 }
 
 @media (max-width: 420px) {
@@ -219,5 +219,5 @@ h1.page-title {
 }
 
 @media (max-height: 700px) {
-  .home-panel { padding-top: 10px; }
+  .home-panel { padding-top: 4px; }
 }
